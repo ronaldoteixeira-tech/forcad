@@ -5,7 +5,7 @@ Landing page de alta conversão para serviços de dedetização em Natal/RN.
 ## Funcionalidades
 
 - Design responsivo (mobile-first)
-- Painel lateral de WhatsApp com formulário de captura de leads
+- CTAs abrem o WhatsApp diretamente com mensagem personalizada e rastreamento por LP
 - Seção de prova social com contadores animados
 - Galeria de fotos com scroll automático
 - FAQ interativo (accordion)

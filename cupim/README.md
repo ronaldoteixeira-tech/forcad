@@ -46,4 +46,4 @@ Depois acesse `http://localhost:4173`.
 
 - O site e estatico e nao precisa de build.
 - Todos os assets usados pela pagina estao em `assets/`.
-- Os CTAs abrem um painel de coleta e so depois enviam a mensagem pelo WhatsApp.
+- Os CTAs abrem diretamente o WhatsApp com uma mensagem de descupiniza??o personalizada e o evento `click_to_whatsapp`.
